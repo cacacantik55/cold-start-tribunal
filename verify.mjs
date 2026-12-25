@@ -1,8 +1,13 @@
 import {createHash} from 'node:crypto';import {readFileSync,readdirSync,statSync} from 'node:fs';
-const site=await (await fetch('https://flying-copper-tjkwhpm-blackberry5.vercel.app')).text();
-const checks=[['live marker',site.includes('TRIBUNAL-V4')],['human touches stated',site.includes('Human-touch ledger')],['identity cliff',site.includes('identity cliff')]];
+const base='https://flying-copper-tjkwhpm-blackberry5.vercel.app';
+const site=await (await fetch(base)).text();
+const local=readFileSync(new URL('./index.html',import.meta.url),'utf8');
+const og=await (await fetch(base+'/og.svg')).text();
+const checks=[['live marker V6',site.includes('TRIBUNAL-V6')],['live equals repo index.html',site===local],['human touches stated',site.includes('Human-touch ledger')],['identity cliff',site.includes('identity cliff')],['MCP authenticated stated',site.includes('331')],['rollback cross-check stated',site.includes('19 polls')],['OG references bounty and 3 touches',og.includes('#1626')&&og.includes('3 human touches')],['bounty backlink',site.includes('https://poidh.xyz/base/bounty/1626')],['repo link',site.includes('https://github.com/cacacantik55/cold-start-tribunal')]];
 const pre=readFileSync(new URL('./PREREGISTRATION.md',import.meta.url));
-console.log('preregistration sha256',createHash('sha256').update(pre).digest('hex'));
+const hash=createHash('sha256').update(pre).digest('hex');
+console.log('preregistration sha256',hash);
+checks.push(['preregistration hash matches locked value',hash==='a5129178f72eae10aed5a5a38e4cd5a1ed2111d4a277c36ab1c2f8f380c5e03a']);
 let leak=false;const walk=d=>{for(const f of readdirSync(d)){const p=d+'/'+f;if(statSync(p).isDirectory())walk(p);else{const t=readFileSync(p,'utf8');if(/claim-deployment\?code=|canary-[0-9a-f]{16}/.test(t))leak=true;}}};
 walk(new URL('.',import.meta.url).pathname);checks.push(['no claim/canary secrets in repo',!leak]);
 for(const [n,ok] of checks)console.log(ok?'PASS':'FAIL',n);

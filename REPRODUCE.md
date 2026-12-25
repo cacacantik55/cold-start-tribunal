@@ -21,7 +21,7 @@ curl -I https://YOUR_PROJECT-YOUR_TEAM.vercel.app   # expect 200
 HOME=$PWD/home npx vercel@69.10.0 setup skills
 HOME=$PWD/home npx vercel@69.10.0 setup plugin --dry-run --yes
 HOME=$PWD/home npx vercel@69.10.0 doctor --json --cwd site
-# MCP probe (unauthenticated; authenticated list_teams needs separate human OAuth):
+# MCP probe (unauthenticated 401; then authenticated: CLI saved token as Bearer was accepted, 331 tools, list_teams/list_projects, no separate OAuth. Never publish the token):
 curl -s -i -X POST https://mcp.vercel.com -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"probe","version":"1.0"}}}'
 # Canary:
 printf '%s' "canary-$(openssl rand -hex 8)" | HOME=$PWD/home npx vercel@69.10.0 env add TRIBUNAL_CANARY production --scope YOUR_TEAM --cwd site
@@ -29,6 +29,6 @@ HOME=$PWD/home npx vercel@69.10.0 env ls --scope YOUR_TEAM --cwd site
 # Update / rollback / promote (use deployment URLs from `vercel list --scope YOUR_TEAM`):
 HOME=$PWD/home npx vercel@69.10.0 deploy --prod --yes --scope YOUR_TEAM --cwd site
 HOME=$PWD/home npx vercel@69.10.0 rollback PREVIOUS_DEPLOYMENT_URL --yes --scope YOUR_TEAM --cwd site
-# poll alias marker for 80s; observed: Success reported, alias kept serving newer deployment
+# poll alias marker + MCP get_alias every 5s for 90s (19 polls); observed: Success reported, alias and MCP kept newer deployment
 HOME=$PWD/home npx vercel@69.10.0 promote NEWER_DEPLOYMENT_URL --yes --scope YOUR_TEAM --cwd site
 HOME=$PWD/home npx vercel@69.10.0 alias ls --scope YOUR_TEAM
