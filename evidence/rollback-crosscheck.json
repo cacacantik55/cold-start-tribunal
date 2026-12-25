@@ -1,0 +1,121 @@
+{
+ "started": "2026-12-25T12:22:28.854Z",
+ "polls": [
+  {
+   "tSec": 0,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 5,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 10,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 15,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 20,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 25,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 30,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 35,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 40,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 45,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 50,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 55,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 60,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 65,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 70,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 75,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 80,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 85,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 90,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  }
+ ],
+ "rollbackCli": {
+  "seconds": "4.9",
+  "success": true
+ },
+ "promoteCli": {
+  "seconds": "4.6",
+  "success": true
+ },
+ "promotePolls": [
+  {
+   "tSec": 0,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  },
+  {
+   "tSec": 5,
+   "aliasMarker": "TRIBUNAL-V3",
+   "mcpAliasDeployment": "dpl_CLqdpJz5nBYVBR5dhoFj2qFvKtx7"
+  }
+ ],
+ "note": "CLI Success printed on stderr; success flags corrected from captured stderr. Polls unchanged."
+}
